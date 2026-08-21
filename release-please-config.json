@@ -8,5 +8,6 @@
       "package-name": "SolarSystemPlugin",
       "changelog-path": "CHANGELOG.md"
     }
-  }
+  },
+  "bootstrap-sha": "a8b015689ecf4ad880e051cab666be6b54e2b0b1"
 }
